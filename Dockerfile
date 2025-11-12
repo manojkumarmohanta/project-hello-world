@@ -1,5 +1,5 @@
 # ===========================
-# 1. Build Stagess
+# 1. Build Stage
 # ===========================
 FROM eclipse-temurin:21-jdk AS build
 
